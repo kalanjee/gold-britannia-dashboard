@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T16:34:35.058702Z",
+  "last_updated": "2026-12-19T22:47:25.532268Z",
   "gold_spot_usd": 3677.9,
   "gold_spot_gbp": 2879.88,
   "gbp_usd": 1.2771,
@@ -229,9 +229,9 @@
       "name": "EUR/USD",
       "category": "FX & Currency",
       "importance": "Medium",
-      "value": 1.0672,
+      "value": 1.0668,
       "unit": "",
-      "change_pct": -0.0,
+      "change_pct": -0.03,
       "signal": "Neutral",
       "reason": "Euro range-bound",
       "source": "openexchangerates"
