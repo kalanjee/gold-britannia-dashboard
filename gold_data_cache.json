@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-19T03:59:23.378677Z",
-  "gold_spot_usd": 3675.1,
-  "gold_spot_gbp": 2877.69,
+  "last_updated": "2026-12-19T09:57:24.978181Z",
+  "gold_spot_usd": 3677.9,
+  "gold_spot_gbp": 2879.88,
   "gbp_usd": 1.2771,
   "britannia_premium_pct": 3.8,
-  "britannia_price_gbp": 2987.04,
-  "britannia_price_prev": 2981.43,
-  "silver_usd": 43.1,
+  "britannia_price_gbp": 2989.32,
+  "britannia_price_prev": 2987.04,
+  "silver_usd": 42.75,
   "variables": [
     {
       "id": 1,
       "name": "Gold Spot (XAU/USD)",
       "category": "Direct Price",
       "importance": "Critical",
-      "value": 3675.1001,
+      "value": 3677.8999,
       "unit": "$",
-      "change_pct": 0.07,
+      "change_pct": 0.08,
       "signal": "Neutral",
       "reason": "No significant change",
       "source": "yfinance"
@@ -27,9 +27,9 @@
       "importance": "Critical",
       "value": 1.2771,
       "unit": "",
-      "change_pct": -0.12,
-      "signal": "Bullish",
-      "reason": "Weaker \u00a3 increases GBP gold price",
+      "change_pct": 0.0,
+      "signal": "Bearish",
+      "reason": "Stronger \u00a3 reduces GBP gold price",
       "source": "openexchangerates"
     },
     {
@@ -111,9 +111,9 @@
       "importance": "Very High",
       "value": 4.99,
       "unit": "%",
-      "change_pct": 1.84,
-      "signal": "Bearish",
-      "reason": "Rising yields weigh on gold",
+      "change_pct": 0.0,
+      "signal": "Neutral",
+      "reason": "Yields stable",
       "source": "FRED"
     },
     {
@@ -135,7 +135,7 @@
       "importance": "Very High",
       "value": 2.86,
       "unit": "%",
-      "change_pct": 1.78,
+      "change_pct": 0.0,
       "signal": "Bearish",
       "reason": "High real yields reduce gold appeal",
       "source": "FRED"
@@ -159,7 +159,7 @@
       "importance": "High",
       "value": 17.39,
       "unit": "",
-      "change_pct": 0.58,
+      "change_pct": -0.0,
       "signal": "Neutral",
       "reason": "Low volatility \u2014 limited fear premium",
       "source": "Yahoo Finance"
@@ -171,7 +171,7 @@
       "importance": "High",
       "value": 333.99,
       "unit": "$",
-      "change_pct": -0.27,
+      "change_pct": -0.0,
       "signal": "Bullish",
       "reason": "ETF demand rising",
       "source": "Yahoo Finance"
@@ -217,11 +217,11 @@
       "name": "DXY (Dollar Index)",
       "category": "FX & Currency",
       "importance": "Very High",
-      "value": 106.441,
+      "value": 106.29,
       "unit": "",
-      "change_pct": 0.14,
-      "signal": "Bearish",
-      "reason": "Strengthening dollar weighs on gold",
+      "change_pct": -0.14,
+      "signal": "Bullish",
+      "reason": "Weakening dollar supports gold priced in USD",
       "source": "Yahoo Finance"
     },
     {
@@ -231,7 +231,7 @@
       "importance": "Medium",
       "value": 1.0673,
       "unit": "",
-      "change_pct": -0.11,
+      "change_pct": 0.0,
       "signal": "Neutral",
       "reason": "Euro range-bound",
       "source": "openexchangerates"
@@ -243,7 +243,7 @@
       "importance": "Medium",
       "value": 6.7056,
       "unit": "",
-      "change_pct": -0.01,
+      "change_pct": 0.0,
       "signal": "Neutral",
       "reason": "Yuan stable vs dollar",
       "source": "openexchangerates"
@@ -265,9 +265,9 @@
       "name": "Silver Spot (XAG/USD)",
       "category": "Commodities",
       "importance": "High",
-      "value": 43.105,
+      "value": 42.746,
       "unit": "$",
-      "change_pct": 0.15,
+      "change_pct": -0.83,
       "signal": "Bullish",
       "reason": "Silver strength supports precious metals complex",
       "source": "yfinance"
@@ -277,11 +277,11 @@
       "name": "Gold/Silver Ratio",
       "category": "Commodities",
       "importance": "Medium",
-      "value": 85.2593,
+      "value": 86.0408,
       "unit": "",
-      "change_pct": -0.08,
+      "change_pct": 0.92,
       "signal": "Neutral",
-      "reason": "Ratio at 85.3 \u2014 elevated, silver may outperform",
+      "reason": "Ratio at 86.0 \u2014 elevated, silver may outperform",
       "source": "Calculated"
     },
     {
@@ -289,9 +289,9 @@
       "name": "Brent Crude Oil",
       "category": "Commodities",
       "importance": "Medium",
-      "value": 88.23,
+      "value": 90.02,
       "unit": "$",
-      "change_pct": 0.34,
+      "change_pct": 2.03,
       "signal": "Neutral",
       "reason": "Oil stable \u2014 limited impact",
       "source": "Yahoo Finance"
@@ -301,9 +301,9 @@
       "name": "Copper Price",
       "category": "Commodities",
       "importance": "Low",
-      "value": 5.4665,
+      "value": 5.383,
       "unit": "$/lb",
-      "change_pct": 0.08,
+      "change_pct": -1.53,
       "signal": "Neutral",
       "reason": "Copper reflects growth outlook, mixed for gold",
       "source": "Yahoo Finance"
@@ -498,7 +498,7 @@
       2927.02,
       2849.27,
       2924.28,
-      2877.69
+      2879.88
     ],
     "gold_spot_usd": [
       4539.9,
@@ -575,7 +575,7 @@
       3738.1,
       3638.8,
       3734.6,
-      3675.1
+      3677.9
     ],
     "britannia_est": [
       3689.93,
@@ -652,7 +652,7 @@
       3038.25,
       2957.54,
       3035.4,
-      2987.04
+      2989.32
     ],
     "fed_rate": [
       3.88,
@@ -963,8 +963,6 @@
       2.85
     ],
     "vix": [
-      14.63,
-      14.25,
       15.19,
       15.84,
       14.89,
@@ -980,6 +978,7 @@
       15.2,
       14.32,
       14.53,
+      15.3,
       15.72,
       16.46,
       17.84,
@@ -1037,6 +1036,7 @@
       26.62,
       26.36,
       28.29,
+      26.8,
       23.81,
       21.96,
       19.26,
@@ -1129,7 +1129,7 @@
       105.72,
       106.62,
       106.05,
-      106.44
+      106.29
     ],
     "gbp_usd": [
       1.3484,
@@ -1283,7 +1283,7 @@
       42.94,
       41.38,
       43.32,
-      43.1
+      42.75
     ],
     "oil": [
       95.52,
@@ -1360,7 +1360,7 @@
       83.17,
       86.18,
       89.66,
-      88.23
+      90.02
     ],
     "gld_holdings": [
       398.96,
@@ -1455,5 +1455,5 @@
       333.99
     ]
   },
-  "move_probability_5pct": 39
+  "move_probability_5pct": 40
 }
