@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-19T09:57:24.978181Z",
+  "last_updated": "2026-12-19T16:34:35.058702Z",
   "gold_spot_usd": 3677.9,
   "gold_spot_gbp": 2879.88,
   "gbp_usd": 1.2771,
   "britannia_premium_pct": 3.8,
   "britannia_price_gbp": 2989.32,
-  "britannia_price_prev": 2987.04,
+  "britannia_price_prev": 2989.32,
   "silver_usd": 42.75,
   "variables": [
     {
@@ -15,7 +15,7 @@
       "importance": "Critical",
       "value": 3677.8999,
       "unit": "$",
-      "change_pct": 0.08,
+      "change_pct": 0.0,
       "signal": "Neutral",
       "reason": "No significant change",
       "source": "yfinance"
@@ -219,9 +219,9 @@
       "importance": "Very High",
       "value": 106.29,
       "unit": "",
-      "change_pct": -0.14,
-      "signal": "Bullish",
-      "reason": "Weakening dollar supports gold priced in USD",
+      "change_pct": 0.0,
+      "signal": "Bearish",
+      "reason": "Strengthening dollar weighs on gold",
       "source": "Yahoo Finance"
     },
     {
@@ -229,9 +229,9 @@
       "name": "EUR/USD",
       "category": "FX & Currency",
       "importance": "Medium",
-      "value": 1.0673,
+      "value": 1.0672,
       "unit": "",
-      "change_pct": 0.0,
+      "change_pct": -0.0,
       "signal": "Neutral",
       "reason": "Euro range-bound",
       "source": "openexchangerates"
@@ -267,7 +267,7 @@
       "importance": "High",
       "value": 42.746,
       "unit": "$",
-      "change_pct": -0.83,
+      "change_pct": -0.0,
       "signal": "Bullish",
       "reason": "Silver strength supports precious metals complex",
       "source": "yfinance"
@@ -279,7 +279,7 @@
       "importance": "Medium",
       "value": 86.0408,
       "unit": "",
-      "change_pct": 0.92,
+      "change_pct": 0.0,
       "signal": "Neutral",
       "reason": "Ratio at 86.0 \u2014 elevated, silver may outperform",
       "source": "Calculated"
@@ -291,7 +291,7 @@
       "importance": "Medium",
       "value": 90.02,
       "unit": "$",
-      "change_pct": 2.03,
+      "change_pct": -0.0,
       "signal": "Neutral",
       "reason": "Oil stable \u2014 limited impact",
       "source": "Yahoo Finance"
@@ -303,7 +303,7 @@
       "importance": "Low",
       "value": 5.383,
       "unit": "$/lb",
-      "change_pct": -1.53,
+      "change_pct": -0.0,
       "signal": "Neutral",
       "reason": "Copper reflects growth outlook, mixed for gold",
       "source": "Yahoo Finance"
@@ -1455,5 +1455,5 @@
       333.99
     ]
   },
-  "move_probability_5pct": 40
+  "move_probability_5pct": 36
 }
