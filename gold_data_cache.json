@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T14:41:42.482441Z",
+  "last_updated": "2026-12-26T19:56:24.307981Z",
   "gold_spot_usd": 3646.7,
   "gold_spot_gbp": 2848.98,
   "gbp_usd": 1.28,
@@ -231,7 +231,7 @@
       "importance": "Medium",
       "value": 1.0704,
       "unit": "",
-      "change_pct": -0.25,
+      "change_pct": 0.0,
       "signal": "Neutral",
       "reason": "Euro range-bound",
       "source": "openexchangerates"
